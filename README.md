@@ -47,6 +47,8 @@ I am a Full-stack Web Developer with hands-on experience building dynamic web ap
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Soubhik2&show_icons=true&theme=radical" alt="Soubhik's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Soubhik2&show_icons=true&theme=radical&v=1" alt="Soubhik's GitHub Stats" />
+  <img src="https://github-readme-stats.shion.dev/api?username=Soubhik2&show_icons=true&theme=radical" alt="Soubhik's GitHub Stats" />
 </div>
 
 ---
